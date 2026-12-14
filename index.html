@@ -1,0 +1,1940 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>My fav Nada — 18 · 12</title>
+
+  <!-- Google Fonts: Arabic & Romantic Serif Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            velvet: '#070406',
+            midnight: '#11080e',
+            burgundy: '#3b0918',
+            wine: '#5e1128',
+            crimson: '#801836',
+            rosegold: '#e8b4b8',
+            blush: '#f4d0d4',
+            antique: '#d4af37',
+            ivory: '#fdf6f7',
+            dusty: '#cbb2b8',
+          },
+          fontFamily: {
+            arabic: ['Cairo', 'Tajawal', 'sans-serif'],
+            amiri: ['Amiri', 'serif'],
+            serif: ['Playfair Display', 'Cormorant Garamond', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --velvet: #070406;
+      --burgundy: #3b0918;
+      --wine: #5e1128;
+      --rosegold: #e8b4b8;
+      --blush: #f4d0d4;
+      --antique: #d4af37;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background-color: var(--velvet);
+      color: #fdf6f7;
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* Ambient Luxury Dark Romance Background & Radial Halos */
+    .bg-dark-romance {
+      background:
+        radial-gradient(circle at 18% 15%, rgba(94, 17, 40, 0.38) 0%, transparent 48%),
+        radial-gradient(circle at 82% 25%, rgba(212, 175, 55, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 50% 82%, rgba(59, 9, 24, 0.55) 0%, transparent 58%),
+        linear-gradient(165deg, #070406 0%, #12060c 48%, #070406 100%);
+    }
+
+    /* Glassmorphism Cards with Rose-Gold Borders */
+    .romance-glass {
+      background: linear-gradient(145deg, rgba(35, 11, 21, 0.76), rgba(14, 6, 11, 0.86));
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(232, 180, 184, 0.28);
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(244, 208, 212, 0.14);
+    }
+
+    .romance-glass-soft {
+      background: rgba(32, 10, 19, 0.58);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(232, 180, 184, 0.22);
+    }
+
+    /* Page Transitions (Cubic-Bezier) */
+    .chapter-view {
+      display: none;
+      width: 100%;
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .chapter-view.active {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .chapter-view.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Interactive Beating Heart */
+    @keyframes heartPulse {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 18px rgba(232, 180, 184, 0.45)); }
+      18% { transform: scale(1.14); filter: drop-shadow(0 0 32px rgba(232, 180, 184, 0.85)); }
+      35% { transform: scale(1.03); }
+      52% { transform: scale(1.18); filter: drop-shadow(0 0 38px rgba(212, 175, 55, 0.75)); }
+    }
+
+    .beating-heart {
+      animation: heartPulse 1.7s infinite ease-in-out;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.2s ease;
+    }
+
+    .beating-heart.fast-beat {
+      animation-duration: 0.65s;
+    }
+
+    /* Floating Spark Text on Heart Tap */
+    @keyframes floatUpFade {
+      0% { opacity: 0; transform: translate(-50%, 6px) scale(0.85); }
+      20% { opacity: 1; transform: translate(-50%, -8px) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, -56px) scale(1.05); }
+    }
+
+    .heart-spark-msg {
+      position: absolute;
+      pointer-events: none;
+      white-space: nowrap;
+      animation: floatUpFade 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      z-index: 30;
+    }
+
+    /* 3D Wax-Sealed Envelope (Page 2) */
+    .envelope-stage {
+      perspective: 1200px;
+    }
+
+    .envelope-3d {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      height: 265px;
+      margin: 0 auto;
+      background: linear-gradient(155deg, #4b0d20 0%, #2a0612 60%, #1c040b 100%);
+      border-radius: 20px;
+      border: 1.5px solid rgba(212, 175, 55, 0.48);
+      box-shadow:
+        0 28px 65px rgba(0, 0, 0, 0.78),
+        0 0 40px rgba(94, 17, 40, 0.55),
+        inset 0 0 30px rgba(212, 175, 55, 0.12);
+      transform-style: preserve-3d;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 145px;
+      background: linear-gradient(180deg, #65122b 0%, #3b0918 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 94%);
+      transform-origin: top center;
+      transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1), z-index 0.3s ease;
+      z-index: 20;
+      border-top-left-radius: 18px;
+      border-top-right-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .envelope-3d.is-open .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    .envelope-pocket {
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      background:
+        linear-gradient(135deg, rgba(94, 17, 40, 0.92) 50%, transparent 50.5%),
+        linear-gradient(225deg, rgba(72, 12, 31, 0.95) 50%, transparent 50.5%);
+      z-index: 12;
+      pointer-events: none;
+    }
+
+    .envelope-letter-card {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 16px;
+      height: 210px;
+      background: linear-gradient(180deg, #fdf6f7 0%, #f4e3e6 100%);
+      color: #2b0712;
+      border-radius: 14px;
+      padding: 18px 16px;
+      z-index: 8;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(212, 175, 55, 0.65);
+      transform: translateY(0);
+      transition: transform 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.25s;
+    }
+
+    .envelope-3d.is-open .envelope-letter-card {
+      transform: translateY(-108px);
+      z-index: 15;
+    }
+
+    .wax-seal-btn {
+      position: absolute;
+      top: 112px;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 25;
+      width: 78px;
+      height: 78px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 32% 30%, #f4d0d4 0%, #d4af37 45%, #8f6b1b 100%);
+      border: 3px solid rgba(253, 246, 247, 0.65);
+      box-shadow:
+        0 10px 26px rgba(0, 0, 0, 0.7),
+        0 0 24px rgba(212, 175, 55, 0.65),
+        inset 0 2px 6px rgba(255, 255, 255, 0.65);
+      cursor: pointer;
+      transition: transform 0.35s ease, opacity 0.45s ease;
+    }
+
+    .wax-seal-btn:hover {
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+
+    .envelope-3d.is-open .wax-seal-btn {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.5);
+      pointer-events: none;
+    }
+
+    /* Polaroid Frame Styling */
+    .polaroid-card {
+      background: linear-gradient(180deg, #fffafb 0%, #f5e6e8 100%);
+      color: #260711;
+      padding: 12px 12px 20px 12px;
+      border-radius: 16px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      width: 100%;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+    }
+
+    .polaroid-card:hover {
+      transform: translateY(-6px) rotate(0deg) !important;
+      box-shadow: 0 24px 50px rgba(94, 17, 40, 0.55);
+    }
+
+    /* Interactive Birthday Candle Flame */
+    @keyframes flameFlicker {
+      0%, 100% { transform: translateX(-50%) scale(1) rotate(-2deg); opacity: 0.96; }
+      25% { transform: translateX(-50%) scale(1.06, 0.95) rotate(2deg); opacity: 1; }
+      50% { transform: translateX(-50%) scale(0.96, 1.07) rotate(-1deg); opacity: 0.92; }
+      75% { transform: translateX(-50%) scale(1.04, 0.97) rotate(2deg); opacity: 1; }
+    }
+
+    .candle-flame {
+      position: absolute;
+      top: -42px;
+      left: 50%;
+      width: 22px;
+      height: 36px;
+      border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%;
+      background: radial-gradient(circle at 50% 72%, #ffffff 0%, #ffe680 35%, #ff9900 72%, rgba(255, 77, 0, 0) 100%);
+      box-shadow:
+        0 0 22px #ffbe3b,
+        0 0 44px rgba(255, 165, 0, 0.75),
+        0 0 70px rgba(232, 180, 184, 0.45);
+      animation: flameFlicker 1.2s infinite ease-in-out;
+      transform-origin: bottom center;
+    }
+
+    @keyframes smokeRise {
+      0% { opacity: 0.85; transform: translate(-50%, 0) scale(0.6); }
+      100% { opacity: 0; transform: translate(-42%, -58px) scale(1.9); }
+    }
+
+    .candle-smoke {
+      position: absolute;
+      top: -26px;
+      left: 50%;
+      width: 16px;
+      height: 16px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(244, 208, 212, 0.75) 0%, transparent 70%);
+      animation: smokeRise 1.6s ease-out forwards;
+      pointer-events: none;
+    }
+
+    /* Page 4 Interactive Slide-Up Reveal Cards */
+    .reveal-vault-card {
+      position: relative;
+      overflow: hidden;
+      min-height: 195px;
+      cursor: pointer;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.45s ease,
+                  border-color 0.45s ease;
+    }
+
+    .reveal-vault-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(212, 175, 55, 0.75);
+      box-shadow: 0 22px 48px rgba(94, 17, 40, 0.48);
+    }
+
+    .reveal-card-cover {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      background: linear-gradient(145deg, #470c1e 0%, #210710 58%, #0d0509 100%);
+      border-radius: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 0.65s ease 0.15s;
+      will-change: transform, opacity;
+    }
+
+    .reveal-vault-card.is-revealed .reveal-card-cover {
+      transform: translateY(-106%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .reveal-card-inner {
+      opacity: 0;
+      transform: translateY(22px) scale(0.97);
+      transition: opacity 0.75s ease 0.25s,
+                  transform 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.25s;
+    }
+
+    .reveal-vault-card.is-revealed .reveal-card-inner {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Equalizer Bars */
+    @keyframes eqBar {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+    .eq-playing .eq-1 { animation: eqBar 0.7s ease-in-out infinite; }
+    .eq-playing .eq-2 { animation: eqBar 0.55s ease-in-out 0.15s infinite; }
+    .eq-playing .eq-3 { animation: eqBar 0.8s ease-in-out 0.3s infinite; }
+
+    /* Shake Animation for Wrong Passcode */
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-8px); }
+      40% { transform: translateX(8px); }
+      60% { transform: translateX(-5px); }
+      80% { transform: translateX(5px); }
+    }
+    .animate-shake {
+      animation: gentleShake 0.45s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-dark-romance text-ivory selection:bg-wine selection:text-blush">
+
+  <!-- Ambient Canvas for Floating Bokeh Petals & Celebratory Confetti -->
+  <canvas id="fxCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-40"></canvas>
+
+  <!-- Pre-wired Background Audio Player with Multiple Fallback Filenames -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg" />
+    <source src="Music . mp3.mp3" type="audio/mpeg" />
+    <source src="birthday.mp3" type="audio/mpeg" />
+    <source src="kol sana . mp3.mp3" type="audio/mpeg" />
+    <source src="song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Hidden File Input for Live Preview Audio Uploader -->
+  <input type="file" id="liveAudioInput" accept="audio/*" class="hidden" />
+
+  <!-- Floating Top-Right Glass Toolbar (Sound Toggle, Live Audio Picker, Quick Chapter Dots) -->
+  <header dir="ltr" class="fixed top-3.5 right-3.5 z-50 flex items-center gap-2 romance-glass px-3 py-2 rounded-full">
+    <!-- Quick Chapter Navigation Dots (1-4) -->
+    <div class="flex items-center gap-1.5 pr-2 border-r border-rosegold/25" title="التنقل السريع بين الصفحات">
+      <button type="button" data-nav-page="1" class="nav-dot w-2.5 h-2.5 rounded-full bg-rosegold transition-all hover:scale-125 cursor-pointer" aria-label="Page 1"></button>
+      <button type="button" data-nav-page="2" class="nav-dot w-2.5 h-2.5 rounded-full bg-rosegold/35 transition-all hover:scale-125 cursor-pointer" aria-label="Page 2"></button>
+      <button type="button" data-nav-page="3" class="nav-dot w-2.5 h-2.5 rounded-full bg-rosegold/35 transition-all hover:scale-125 cursor-pointer" aria-label="Page 3"></button>
+      <button type="button" data-nav-page="4" class="nav-dot w-2.5 h-2.5 rounded-full bg-rosegold/35 transition-all hover:scale-125 cursor-pointer" aria-label="Page 4"></button>
+    </div>
+
+    <!-- Live Audio Picker for Instant Preview Testing -->
+    <button
+      type="button"
+      id="pickAudioBtn"
+      title="اختيار ملف أغنية من جهازك للتجربة"
+      class="px-2.5 py-1 rounded-full bg-wine/60 hover:bg-wine border border-rosegold/40 text-blush text-xs font-semibold transition-all active:scale-95 cursor-pointer"
+    >
+      🎵+
+    </button>
+
+    <!-- Sound Toggle Button -->
+    <button
+      type="button"
+      id="soundToggleBtn"
+      title="تشغيل / إيقاف الموسيقى"
+      class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-burgundy/80 hover:bg-wine border border-rosegold/45 text-ivory text-xs font-semibold transition-all active:scale-95 cursor-pointer"
+    >
+      <span id="soundIcon">🔇</span>
+      <span id="eqBars" class="flex items-end gap-0.5 h-3.5">
+        <span class="eq-1 w-0.5 h-1 bg-rosegold rounded-full"></span>
+        <span class="eq-2 w-0.5 h-2 bg-antique rounded-full"></span>
+        <span class="eq-3 w-0.5 h-1 bg-rosegold rounded-full"></span>
+      </span>
+    </button>
+  </header>
+
+  <!-- Subtle Floating Toast Notification (Replaces alert()) -->
+  <div
+    id="toastBanner"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300 romance-glass px-5 py-3 rounded-2xl border border-antique/50 text-center max-w-[90vw] shadow-2xl"
+  >
+    <p id="toastText" class="text-sm sm:text-base font-semibold text-blush"></p>
+  </div>
+
+  <!-- =========================================================================
+       PAGE 1: THE SECRET DOOR (الباب السري)
+       ========================================================================= -->
+  <main id="page1" class="chapter-view active visible min-h-screen items-center justify-center px-4 pt-20 pb-12 relative">
+    <div class="w-full max-w-lg mx-auto text-center">
+
+      <!-- Top Badge: Live 21 Years Life Milestone Counter -->
+      <div class="romance-glass inline-block w-full max-w-md rounded-3xl px-4 sm:px-5 py-4 mb-6 border border-antique/45 shadow-xl">
+        <div class="flex items-center justify-center gap-2 text-xs sm:text-sm text-antique font-bold tracking-wide mb-2.5">
+          <span>✨</span>
+          <span>18 · 12 — منورة الدنيا بقالك 21 سنة يا ندا</span>
+          <span>✨</span>
+        </div>
+        <div dir="ltr" class="grid grid-cols-5 gap-1.5 sm:gap-2.5 text-center">
+          <div class="bg-midnight/85 rounded-xl px-2 py-2 border border-rosegold/25">
+            <span id="lifeYears" class="block font-serif text-base sm:text-xl font-bold text-rosegold">21</span>
+            <span class="text-[10px] text-dusty">سنة</span>
+          </div>
+          <div class="bg-midnight/85 rounded-xl px-2 py-2 border border-rosegold/25">
+            <span id="lifeDays" class="block font-serif text-base sm:text-xl font-bold text-blush">00</span>
+            <span class="text-[10px] text-dusty">يوم</span>
+          </div>
+          <div class="bg-midnight/85 rounded-xl px-2 py-2 border border-rosegold/25">
+            <span id="lifeHours" class="block font-serif text-base sm:text-xl font-bold text-blush">00</span>
+            <span class="text-[10px] text-dusty">ساعة</span>
+          </div>
+          <div class="bg-midnight/85 rounded-xl px-2 py-2 border border-rosegold/25">
+            <span id="lifeMinutes" class="block font-serif text-base sm:text-xl font-bold text-blush">00</span>
+            <span class="text-[10px] text-dusty">دقيقة</span>
+          </div>
+          <div class="bg-midnight/85 rounded-xl px-2 py-2 border border-antique/40">
+            <span id="lifeSeconds" class="block font-serif text-base sm:text-xl font-bold text-antique">00</span>
+            <span class="text-[10px] text-dusty">ثانية</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Secret Door Glass Card -->
+      <section class="romance-glass rounded-[2rem] p-6 sm:p-9 relative overflow-hidden">
+        <span dir="ltr" class="block font-serif italic text-xs tracking-[0.3em] text-rosegold/80 uppercase mb-2">
+          Chapter I · The Secret Door
+        </span>
+
+        <!-- Interactive Glowing Beating Heart Centerpiece -->
+        <div id="heartStage" class="relative my-4 flex flex-col items-center justify-center">
+          <button
+            type="button"
+            id="beatingHeartBtn"
+            aria-label="اضغطي على القلب"
+            class="beating-heart relative w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-br from-wine/60 to-burgundy/90 border border-rosegold/45 flex items-center justify-center focus:outline-none"
+          >
+            <svg class="w-11 h-11 sm:w-12 sm:h-12 text-rosegold" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+          </button>
+          <span class="text-[11px] text-dusty/75 mt-2">جربي تدوسي على القلب يا ندا ✨</span>
+        </div>
+
+        <!-- Playful Inside-Joke Welcome Line -->
+        <h1 class="text-xl sm:text-3xl font-extrabold text-ivory leading-snug mb-2">
+          خش برجلك اليمين يا عجلي المفضل😂😍
+        </h1>
+        <p class="text-sm sm:text-base text-dusty/90 mb-6">
+          في حاجة مخصوصة مستنياكي جوه… اكتبي الكلمة السرية وافتحي الباب 🗝️
+        </p>
+
+        <!-- Passcode Gate Form (ICAY) -->
+        <form id="doorForm" class="space-y-4 max-w-xs mx-auto">
+          <div id="doorInputWrapper" class="relative">
+            <input
+              type="text"
+              id="doorPassInput"
+              dir="ltr"
+              autocomplete="off"
+              placeholder="Enter Secret Code..."
+              class="w-full px-5 py-3.5 rounded-2xl bg-midnight/90 border border-rosegold/40 focus:border-antique focus:outline-none text-center font-serif tracking-[0.25em] text-lg uppercase text-ivory placeholder:text-dusty/45 placeholder:tracking-normal placeholder:font-arabic"
+            />
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-wine via-crimson to-wine hover:brightness-110 border border-rosegold/60 text-ivory font-bold text-base sm:text-lg shadow-[0_12px_30px_rgba(94,17,40,0.65)] transition-all active:scale-95 cursor-pointer"
+          >
+            افتحي الباب السري ✨
+          </button>
+        </form>
+
+        <!-- Playful Hint Tooltip -->
+        <div class="mt-5">
+          <button
+            type="button"
+            id="doorHintBtn"
+            class="text-xs text-rosegold/80 hover:text-antique underline underline-offset-4 transition-colors cursor-pointer"
+          >
+            مش فاكرة الكود؟ دوسي هنا لتلميح صغير 🤫
+          </button>
+          <p id="doorHintMsg" class="hidden mt-2 text-xs sm:text-sm text-blush bg-wine/35 border border-rosegold/30 rounded-xl px-3 py-2">
+            اختصار 4 حروف بالإنجليزي: <strong dir="ltr" class="text-antique tracking-widest">I C A Y</strong> (I Care About You) 🤍
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- =========================================================================
+       PAGE 2: SOMETHING SPECIAL (3D WAX-SEALED ENVELOPE)
+       ========================================================================= -->
+  <section id="page2" class="chapter-view min-h-screen items-center justify-center px-4 pt-20 pb-12 relative">
+    <div class="w-full max-w-lg mx-auto text-center">
+      <span dir="ltr" class="block font-serif italic text-xs tracking-[0.3em] text-rosegold/80 uppercase mb-2">
+        Chapter II · Something Special
+      </span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-ivory mb-2">
+        رسالة مقفولة بالشمع الأحمر ليكي 💌
+      </h2>
+      <p class="text-sm text-dusty/85 mb-12">
+        اضغطي على الختم الذهبي <span dir="ltr" class="text-antique font-serif font-bold">18 · 12</span> عشان تفكّي الظرف
+      </p>
+
+      <!-- 3D Ornate Burgundy & Gold Envelope -->
+      <div class="envelope-stage my-6 pt-16 pb-4">
+        <div id="envelope3d" class="envelope-3d">
+          <!-- Top Triangular Flap -->
+          <div class="envelope-flap"></div>
+
+          <!-- Corner Decorative Roses -->
+          <span class="absolute top-3 left-3.5 text-xl z-20 opacity-85 select-none">🌹</span>
+          <span class="absolute top-3 right-3.5 text-xl z-20 opacity-85 select-none">🌹</span>
+          <span class="absolute bottom-3 left-3.5 text-lg z-20 opacity-75 select-none">✨</span>
+          <span class="absolute bottom-3 right-3.5 text-lg z-20 opacity-75 select-none">✨</span>
+
+          <!-- Rising Inner Letter Card -->
+          <div class="envelope-letter-card flex flex-col items-center justify-center text-center">
+            <span dir="ltr" class="font-serif text-xs uppercase tracking-[0.25em] text-wine/80 mb-1">
+              For My Favorite Person
+            </span>
+            <h3 class="font-amiri text-2xl sm:text-3xl font-bold text-burgundy mb-2">
+              كل سنة وإنتِ طيبة يا ندا 🤍
+            </h3>
+            <p class="text-xs sm:text-sm text-wine/90 leading-relaxed">
+              النهارده مش يوم عادي… ده اليوم اللي الدنيا نورت فيه بوجودك وبضحكتك اللي بتغير مود أي مكان.
+            </p>
+          </div>
+
+          <!-- Front Envelope Pocket -->
+          <div class="envelope-pocket"></div>
+
+          <!-- Stamped 18 · 12 Wax Seal Button -->
+          <button
+            type="button"
+            id="waxSealBtn"
+            aria-label="فك الختم الشمعي"
+            class="wax-seal-btn flex flex-col items-center justify-center"
+          >
+            <span dir="ltr" class="font-serif text-sm font-extrabold text-burgundy tracking-wider leading-none">
+              18 · 12
+            </span>
+            <span class="text-[10px] text-burgundy/90 font-bold mt-0.5">افتحي</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Downward-Pointing Prompt Revealed After Opening the Wax Seal -->
+      <div id="envelopeNextCta" class="hidden mt-8 flex-col items-center justify-center transition-all duration-500">
+        <div class="flex flex-col items-center text-antique mb-2 animate-bounce">
+          <span class="text-xs font-bold tracking-wide text-blush/90 mb-0.5">اقري الرسالة وبعدين انزلي لتحت</span>
+          <span class="text-2xl leading-none">↓</span>
+        </div>
+
+        <button
+          type="button"
+          id="openEnvelopeBtn"
+          class="inline-flex items-center justify-center gap-2.5 px-9 py-4 rounded-full bg-gradient-to-r from-wine via-crimson to-wine hover:brightness-110 border-2 border-antique/75 text-ivory font-extrabold text-base sm:text-lg shadow-[0_14px_38px_rgba(212,175,55,0.35)] transition-all hover:scale-105 active:scale-95 cursor-pointer"
+        >
+          <span>دوسي هنا وكمّلي ↓</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 3: MY FAV NADA (MAIN BIRTHDAY CELEBRATION)
+       ========================================================================= -->
+  <section id="page3" class="chapter-view min-h-screen px-4 pt-20 pb-16 relative">
+    <div class="w-full max-w-4xl mx-auto">
+
+      <!-- Chapter Header -->
+      <div class="text-center mb-10">
+        <span dir="ltr" class="inline-block px-4 py-1 rounded-full romance-glass-soft text-xs font-serif tracking-[0.28em] text-antique uppercase mb-3">
+          Chapter III · Happy 21st Birthday
+        </span>
+        <h2 dir="ltr" class="font-serif text-3xl sm:text-5xl font-bold text-ivory tracking-wide">
+          18 · 12 — <span class="text-rosegold">My fav Nada</span> ✨
+        </h2>
+        <p class="text-base sm:text-lg font-bold text-blush mt-2">
+          كل سنة وإنتِ طيبة يا ندا ✨
+        </p>
+        <p class="text-xs sm:text-sm text-dusty/85 mt-1">
+          21 سنة من الجمال، والروح الحلوة، والضحك اللي مبيخلصش
+        </p>
+      </div>
+
+      <!-- Playful Inside-Joke Highlight Card -->
+      <div class="max-w-xl mx-auto mb-12">
+        <div id="cowJokeCard" class="romance-glass rounded-3xl p-6 sm:p-7 text-center border border-antique/55 relative overflow-hidden cursor-pointer hover:border-antique transition-all">
+          <div class="inline-flex items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-wine/55 border border-rosegold/40 text-lg mb-3">
+            <span>👑</span>
+            <span>🐮</span>
+            <span>🦌</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-blush">
+            عجل ولا غزال؟ ميهمش انت عجل 😂
+          </h3>
+          <p class="text-xs sm:text-sm text-dusty/80 mt-1.5">
+            بس أحلى وألطف عجل في الكوكب كله بلا منازع يا ندا 🤍✨
+          </p>
+        </div>
+      </div>
+
+      <!-- 10 Heartfelt, Romantic-Yet-Non-Confessional & Playful Birthday Messages -->
+      <div class="mb-14">
+        <div class="text-center mb-7">
+          <span dir="ltr" class="text-xs font-serif uppercase tracking-[0.28em] text-rosegold">01 · Birthday Notes</span>
+          <h3 class="text-2xl sm:text-3xl font-bold text-ivory mt-1">10 حاجات بمناسبة عيد ميلادك 💌</h3>
+        </div>
+
+        <div id="tenMessagesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5"></div>
+      </div>
+
+      <!-- 4 Pre-Wired Polaroid Photo Gallery with Live Preview Uploaders -->
+      <div class="mb-16">
+        <div class="text-center mb-8">
+          <span dir="ltr" class="text-xs font-serif uppercase tracking-[0.28em] text-rosegold">02 · Favorite Frames</span>
+          <h3 class="text-2xl sm:text-3xl font-bold text-ivory mt-1">ذكريات ولقطات بتتحكي 📸</h3>
+          <p class="text-xs text-dusty/75 mt-1">(تقدري تضغطي على أي إطار لتجربة صورة من جهازك في المعاينة)</p>
+        </div>
+
+        <div id="polaroidGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch"></div>
+      </div>
+
+      <!-- Interactive Birthday Wish Candle -->
+      <div class="max-w-xl mx-auto mb-14">
+        <div class="romance-glass rounded-3xl p-7 sm:p-9 text-center border border-rosegold/45 relative">
+          <span dir="ltr" class="text-xs font-serif uppercase tracking-[0.28em] text-antique block mb-2">
+            03 · Make A Wish
+          </span>
+          <h3 id="candleTitle" class="text-xl sm:text-2xl font-bold text-ivory mb-2">
+            اتمني أمنية وطفي الشمعة يا ندا… 🕯️✨
+          </h3>
+          <p id="candleSubtitle" class="text-xs sm:text-sm text-dusty/80 mb-10">
+            غمضي عينك ثانية، اتمني أمنية حلوة للسنة الجديدة، واضغطي على الشمعة
+          </p>
+
+          <!-- Luxury Mini Cake & Interactive Candle -->
+          <div id="wishCandleBtn" role="button" tabindex="0" class="relative inline-flex flex-col items-center cursor-pointer select-none group pt-6">
+            <!-- Candle Stick + Flame -->
+            <div class="relative w-5 h-16 rounded-t-md bg-gradient-to-b from-ivory via-blush to-rosegold border border-antique/50 shadow-md">
+              <div id="candleFlame" class="candle-flame"></div>
+              <div id="candleSmokeContainer"></div>
+            </div>
+            <!-- Mini Luxury Cake Base -->
+            <div class="w-40 h-14 rounded-t-2xl bg-gradient-to-b from-wine to-burgundy border-t-4 border-blush/90 border-x border-antique/50 flex items-center justify-center shadow-xl">
+              <span dir="ltr" class="font-serif text-sm font-bold text-antique tracking-widest">21 · NADA</span>
+            </div>
+            <div class="w-48 h-3 rounded-full bg-gradient-to-r from-antique/40 via-antique to-antique/40 shadow-lg"></div>
+          </div>
+
+          <!-- Hidden Wish Blessing Revealed After Blowing Out Candle -->
+          <div id="wishBlessingBox" class="hidden mt-7 pt-5 border-t border-rosegold/25">
+            <p class="text-base sm:text-lg font-bold text-blush leading-relaxed">
+              يارب كل أمنية اتمنيتيها النهارده يا ندا تتحقق بأجمل مما تتخيلي، وتكون سنة مليانة خير وراحة بال ونجاح ليكي 🥂🤍
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Golden Scratch-Card Voucher (HTML5 Canvas) -->
+      <div class="max-w-xl mx-auto mb-16">
+        <div class="romance-glass rounded-3xl p-6 sm:p-8 text-center border border-antique/50">
+          <span dir="ltr" class="text-xs font-serif uppercase tracking-[0.28em] text-antique block mb-1.5">
+            04 · Golden Birthday Voucher
+          </span>
+          <h3 class="text-xl sm:text-2xl font-bold text-ivory mb-1">
+            اخربشي الكارت الذهبي ده 🪙✨
+          </h3>
+          <p class="text-xs text-dusty/80 mb-5">
+            مشّي صباعك أو الماوس على الطبقة الذهبية عشان تشوفي هديتك
+          </p>
+
+          <!-- Scratch Card Container -->
+          <div class="relative w-full h-44 sm:h-48 rounded-2xl overflow-hidden border-2 border-antique/70 shadow-2xl select-none bg-gradient-to-br from-burgundy via-wine to-midnight">
+            <!-- Underneath Revealed Gift -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center p-5 text-center">
+              <span class="text-2xl mb-1.5">🍦✨</span>
+              <p class="text-base sm:text-lg font-extrabold text-blush leading-relaxed">
+                عزومة آيس كريم أو حاجة حلوة على حسابي وقت ما تحبي 🍦✨
+              </p>
+            </div>
+            <!-- Scratchable Foil Canvas -->
+            <canvas id="scratchCanvas" class="absolute inset-0 w-full h-full cursor-grab active:cursor-grabbing touch-none"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Teaser Arrow CTA to Page 4 -->
+      <div class="text-center pb-8">
+        <button
+          type="button"
+          id="goToVaultTeaserBtn"
+          class="group inline-flex flex-col items-center gap-3 romance-glass hover:border-antique px-7 py-5 rounded-3xl shadow-[0_18px_45px_rgba(94,17,40,0.6)] transition-all hover:scale-105 active:scale-95 cursor-pointer"
+        >
+          <span class="text-base sm:text-lg font-extrabold text-blush group-hover:text-ivory transition-colors">
+            انتي فاكره كدا خلصنا؟ دوسي علي السهم ويلا بينا نكمل
+          </span>
+          <span class="w-12 h-12 rounded-full bg-gradient-to-r from-wine to-crimson border border-antique/70 flex items-center justify-center text-ivory text-xl animate-bounce shadow-lg">
+            ↓
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 4: THE SECRET VIP VAULT (الخزنة السرية)
+       ========================================================================= -->
+  <section id="page4" class="chapter-view min-h-screen px-4 pt-20 pb-16 relative">
+    <div class="w-full max-w-4xl mx-auto">
+
+      <!-- LOCKED STATE: SECRET VAULT GATE -->
+      <div id="vaultLockScreen" class="max-w-lg mx-auto my-6">
+        <div class="romance-glass rounded-[2rem] p-7 sm:p-10 text-center border border-antique/55">
+          <div class="w-20 h-20 mx-auto mb-5 rounded-full bg-gradient-to-br from-wine to-burgundy border border-antique/65 flex items-center justify-center text-3xl shadow-[0_0_30px_rgba(212,175,55,0.35)]">
+            🔐
+          </div>
+          <span dir="ltr" class="block font-serif italic text-xs tracking-[0.28em] text-antique uppercase mb-2">
+            Chapter IV · The Secret VIP Vault
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-ivory mb-2">
+            الخزنة السرية الأخيرة ✨
+          </h2>
+          <p class="text-sm text-dusty/85 mb-6 leading-relaxed">
+            عشان تفتحي الخزنة دي يا ندا، اكتبي الكلمة السرية الشهيرة اللي دايمًا بنقولها لبعض 😉
+          </p>
+
+          <form id="vaultUnlockForm" class="space-y-4 max-w-xs mx-auto">
+            <div id="vaultInputWrapper">
+              <input
+                type="text"
+                id="vaultPassInput"
+                dir="rtl"
+                autocomplete="off"
+                placeholder="اكتبي الكلمة السرية هنا..."
+                class="w-full px-5 py-3.5 rounded-2xl bg-midnight/90 border border-rosegold/45 focus:border-antique focus:outline-none text-center text-lg font-bold text-ivory placeholder:text-dusty/45"
+              />
+            </div>
+
+            <button
+              type="submit"
+              class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-wine via-crimson to-wine hover:brightness-110 border border-antique/65 text-ivory font-bold text-base sm:text-lg shadow-[0_12px_30px_rgba(94,17,40,0.65)] transition-all active:scale-95 cursor-pointer"
+            >
+              افتحي الخزنة السرية 🗝️
+            </button>
+          </form>
+
+          <!-- Clever Playful Hint -->
+          <div class="mt-5">
+            <button
+              type="button"
+              id="vaultHintBtn"
+              class="text-xs text-rosegold/85 hover:text-antique underline underline-offset-4 cursor-pointer"
+            >
+              محتاجة تلميح؟ دوسي هنا 😂
+            </button>
+            <p id="vaultHintMsg" class="hidden mt-2 text-xs sm:text-sm text-blush bg-wine/35 border border-rosegold/30 rounded-xl px-3 py-2">
+              كلمتين بالعربي أولهم <strong>"عجلي..."</strong> واللي مكتوبة في أول صفحة فوق 😂❤️
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNLOCKED STATE: VIP VAULT CONTENT -->
+      <div id="vaultUnlockedContent" class="hidden">
+        <!-- Vault Header -->
+        <div class="text-center mb-12">
+          <span dir="ltr" class="inline-block px-4 py-1 rounded-full romance-glass-soft text-xs font-serif tracking-[0.28em] text-antique uppercase mb-3">
+            VIP Access Granted · 18 · 12
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-ivory">
+            أهلاً بيكي جوه الخزنة السرية يا <span class="text-rosegold">عجلي المفضل</span> 🤍
+          </h2>
+          <p class="text-sm text-dusty/85 mt-2">
+            الجزء ده معمول مخصوص عشان يفضل ذكرى حلوة بينا
+          </p>
+        </div>
+
+        <!-- 1. Highlight Video Slot -->
+        <div class="max-w-2xl mx-auto mb-14">
+          <div class="romance-glass rounded-3xl p-5 sm:p-7 border border-antique/50">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div>
+                <span dir="ltr" class="text-[11px] font-serif uppercase tracking-[0.25em] text-antique block">01 · Highlight Reel</span>
+                <h3 class="text-lg sm:text-xl font-bold text-ivory">فيديو المفاجأة 🎬</h3>
+              </div>
+              <label
+                for="vaultVideoUpload"
+                class="px-3.5 py-1.5 rounded-full bg-wine/70 hover:bg-wine border border-rosegold/45 text-xs font-semibold text-blush cursor-pointer transition-all"
+              >
+                🎬 تجربة فيديو
+              </label>
+              <input type="file" id="vaultVideoUpload" accept="video/*" class="hidden" />
+            </div>
+
+            <div class="relative rounded-2xl overflow-hidden bg-midnight border border-rosegold/30 aspect-video flex items-center justify-center">
+              <video
+                id="vaultVideoPlayer"
+                src="video_1.mp4"
+                controls
+                playsinline
+                class="w-full h-full object-cover"
+              ></video>
+              <!-- Graceful Fallback Overlay if video_1.mp4 isn't loaded yet -->
+              <div id="videoFallbackOverlay" class="hidden absolute inset-0 bg-gradient-to-br from-burgundy/90 via-midnight/95 to-velvet flex flex-col items-center justify-center p-6 text-center">
+                <span class="text-4xl mb-2">🎞️✨</span>
+                <p class="text-sm sm:text-base font-bold text-blush mb-1">
+                  مكان الفيديو السري جاهز (<span dir="ltr" class="text-antique font-mono text-xs">video_1.mp4</span>)
+                </p>
+                <p class="text-xs text-dusty/80">
+                  حطي ملف الفيديو بنفس الاسم جنب الموقع أو اضغطي على زرار <strong>"🎬 تجربة فيديو"</strong> فوق لمعاينته حالاً
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Two Interactive Slide-Up Reveal Cards -->
+        <div class="mb-14">
+          <div class="text-center mb-8">
+            <span dir="ltr" class="text-xs font-serif uppercase tracking-[0.28em] text-rosegold">02 · Secret Letters</span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-ivory mt-1">
+              رسالتين مقفولين ليكي… دوسي على كل كارت عشان يتفتح 💌
+            </h3>
+          </div>
+          <div id="vaultRevealCardsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto"></div>
+        </div>
+
+        <!-- 3. Final Interactive Mood Check + Smart WhatsApp Reply -->
+        <div class="max-w-2xl mx-auto mb-12">
+          <div class="romance-glass rounded-3xl p-7 sm:p-10 text-center border border-antique/55 relative overflow-hidden">
+            <span dir="ltr" class="text-xs font-serif uppercase tracking-[0.28em] text-antique block mb-2">
+              03 · Final Question
+            </span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-ivory mb-2">
+              قوليلي بصراحة يا ندا… مبسوطة بالمفاجأة دي؟ ✨
+            </h3>
+            <p class="text-xs sm:text-sm text-dusty/80 mb-7">
+              اختاري إجابتك عشان توصلني في ساعتها 🤍
+            </p>
+
+            <!-- 3 Interactive Choice Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-3.5 sm:gap-4 relative min-h-[64px]">
+              <button
+                type="button"
+                data-mood="مبسوطة جدا 😍"
+                class="mood-choice-btn px-6 py-3.5 rounded-2xl bg-gradient-to-r from-wine via-crimson to-wine hover:brightness-110 border border-antique/70 text-ivory text-base sm:text-lg font-extrabold shadow-[0_10px_28px_rgba(94,17,40,0.65)] hover:scale-105 active:scale-95 transition-all cursor-pointer"
+              >
+                مبسوطة جدا 😍
+              </button>
+
+              <button
+                type="button"
+                data-mood="مبسوطة 😊"
+                class="mood-choice-btn px-6 py-3.5 rounded-2xl romance-glass-soft hover:border-rosegold text-ivory text-base sm:text-lg font-bold hover:scale-105 active:scale-95 transition-all cursor-pointer"
+              >
+                مبسوطة 😊
+              </button>
+
+              <button
+                type="button"
+                id="dodgingNormalBtn"
+                class="px-5 py-3.5 rounded-2xl bg-midnight/85 border border-dusty/30 text-dusty/85 text-base sm:text-lg font-semibold transition-transform duration-300 cursor-pointer"
+              >
+                عادي 😒
+              </button>
+            </div>
+
+            <!-- Dynamic Celebration Message & Smart WhatsApp Reply Button -->
+            <div id="moodResultPanel" class="hidden mt-7 pt-6 border-t border-rosegold/25">
+              <p id="moodResultMessage" class="text-lg sm:text-xl font-bold text-blush mb-5 leading-relaxed"></p>
+
+              <button
+                type="button"
+                id="whatsappReplyBtn"
+                class="inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-gradient-to-r from-[#1f6e43] via-[#258551] to-[#1b5e39] border border-emerald-300/45 text-white text-base sm:text-lg font-extrabold shadow-[0_12px_32px_rgba(37,133,81,0.48)] hover:scale-105 active:scale-95 transition-all cursor-pointer"
+              >
+                <span>ابعتيلي إجابتك على واتساب</span>
+                <span class="text-xl">💌</span>
+              </button>
+              <p id="clipboardConfirmNote" class="hidden mt-3 text-xs sm:text-sm text-antique font-semibold"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Back to Celebration Footer -->
+        <div class="text-center">
+          <button
+            type="button"
+            id="backToPage3Btn"
+            class="text-xs sm:text-sm text-rosegold/80 hover:text-ivory underline underline-offset-4 cursor-pointer"
+          >
+            ↑ الرجوع لصفحة الاحتفال الرئيسية
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    /**
+     * =========================================================================
+     * WHATSAPP PHONE NUMBER CONFIGURATION (INTEGRATED)
+     * =========================================================================
+     */
+    const WHATSAPP_NUMBER = "201229953918";
+
+    /* =========================================================================
+       DATA & PERSONALIZED CONTENT
+       ========================================================================= */
+    const HEART_SPARK_PHRASES = [
+      "قربتي تفتحي المفاجأة ✨",
+      "كل سنة وإنتِ طيبة 🤍",
+      "أحلى مواليد 18 · 12 👑",
+      "جاهزة؟ يلا بينا 💌",
+      "ضحكتك بالدنيا 🌹"
+    ];
+
+    const TEN_BIRTHDAY_MESSAGES = [
+      { num: "01", text: "كل سنة وإنتِ طيبة يا ندا، ويارب السنة الـ 21 تكون بداية لكل حاجة حلوة بتتمنيها." },
+      { num: "02", text: "في ناس وجودهم في اليوم بيخليه أخف وأجمل من غير مجهود… وإنتِ أولهم يا ندا." },
+      { num: "03", text: "You are my fav notification ✨🤍" },
+      { num: "04", text: "مواليد 18 ديسمبر دايمًا ليهم كاريزما خاصة، وإنتِ واخدة النصيب الأكبر منها." },
+      { num: "05", text: "أتمنى لك سنة مليانة راحة بال، ونجاحات تليق بقلبك الطيب وطموحك." },
+      { num: "06", text: "مهما كبرتي هتفضلي بنفس الروح العفوية اللي بتخلي أي قعدة ليها طعم تاني." },
+      { num: "07", text: "يارب دايمًا محاطة بالناس اللي بتقدرك وبتفهمك من غير ما تحتاجي تشرحي." },
+      { num: "08", text: "النهارده يومك إنتِ وبس يا ندا… احتفلي وافرحي على قد ما تقدري." },
+      { num: "09", text: "شكرًا على كل مرة كانت فيها كلمة منك أو هزار بسيط سبب في إن اليوم يتعدل." },
+      { num: "10", text: "سنة جديدة سعيدة عليكي يا ست البنات… ودايمًا منورة الدنيا بوجودك ✨🤍" }
+    ];
+
+    const MAIN_POLAROID_PHOTOS = [
+      {
+        src: "bc1e3e870fcd427dafa8d75cd5900914.jpg",
+        caption: "فرق الطول ده حكاية لوحده 😂👑",
+        tilt: "-2deg"
+      },
+      {
+        src: "f7cca2411f894316abc8e24c882eddfc.jpg",
+        caption: "أحلى ضحكة قدام البحر 🌊🤍",
+        tilt: "2deg"
+      },
+      {
+        src: "IMG-20261201-WA0202.jpg",
+        caption: "لحظة تتعاش تاني ✨🌹",
+        tilt: "-1.5deg"
+      },
+      {
+        src: "WhatsApp Image 2026-12-09 at 8.42.06 PM.jpeg",
+        caption: "My fav Nada · 18 · 12 🤍",
+        tilt: "2.2deg"
+      }
+    ];
+
+    const VAULT_REVEAL_CARDS = [
+      {
+        tag: "الرسالة الأولى · 01",
+        coverTitle: "اضغطي لفتح الرسالة الأولى 💌",
+        coverHint: "كلام من القلب ليكي…",
+        body: "مش عارف إيه أحلى.. إن النهارده عيد ميلادك، ولا إن الدنيا فيها حد زيك أصلًا."
+      },
+      {
+        tag: "الرسالة التانية · 02",
+        coverTitle: "اضغطي لفتح الرسالة التانية ✨",
+        coverHint: "أمنية صغيرة في آخر المفاجأة…",
+        body: "انا اتمني تكوني وصلتي لهنا .. اتمني تكوني مبتسمه"
+      }
+    ];
+
+    /* =========================================================================
+       TOAST HELPER (NO alert() USED ANYWHERE)
+       ========================================================================= */
+    let toastTimer = null;
+    function showToast(message) {
+      const banner = document.getElementById("toastBanner");
+      const textEl = document.getElementById("toastText");
+      if (!banner || !textEl) return;
+
+      textEl.textContent = message;
+      banner.classList.remove("opacity-0", "translate-y-4");
+      banner.classList.add("opacity-100", "translate-y-0");
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.add("opacity-0", "translate-y-4");
+        banner.classList.remove("opacity-100", "translate-y-0");
+      }, 3200);
+    }
+
+    /* =========================================================================
+       CLIPBOARD & SAFE SHARE HELPER (PREVENTS IFRAME NAVIGATION ERRORS)
+       ========================================================================= */
+    function copyTextToClipboard(text) {
+      try {
+        const tempInput = document.createElement("textarea");
+        tempInput.value = text;
+        tempInput.setAttribute("readonly", "");
+        tempInput.style.position = "fixed";
+        tempInput.style.opacity = "0";
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand("copy");
+        document.body.removeChild(tempInput);
+        return true;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    /* =========================================================================
+       SINGLE-PAGE VIEW CONTROLLER (4 CHAPTERS)
+       ========================================================================= */
+    let currentChapter = 1;
+
+    function goToChapter(pageNum) {
+      const target = Math.min(4, Math.max(1, Number(pageNum) || 1));
+      currentChapter = target;
+
+      for (let i = 1; i <= 4; i++) {
+        const view = document.getElementById(`page${i}`);
+        if (!view) continue;
+        if (i === target) {
+          view.classList.add("active");
+          requestAnimationFrame(() => {
+            view.classList.add("visible");
+          });
+        } else {
+          view.classList.remove("visible", "active");
+        }
+      }
+
+      document.querySelectorAll(".nav-dot").forEach((dot) => {
+        const dotPage = Number(dot.dataset.navPage);
+        if (dotPage === target) {
+          dot.classList.remove("bg-rosegold/35");
+          dot.classList.add("bg-rosegold", "scale-125");
+        } else {
+          dot.classList.add("bg-rosegold/35");
+          dot.classList.remove("bg-rosegold", "scale-125");
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+
+      if (target === 3) {
+        setTimeout(() => {
+          initScratchCardCanvas();
+        }, 120);
+      }
+    }
+
+    /* =========================================================================
+       AMBIENT PARTICLE & CONFETTI CANVAS ENGINE
+       ========================================================================= */
+    class ParticleFX {
+      constructor(canvas) {
+        this.canvas = canvas;
+        this.ctx = canvas ? canvas.getContext("2d") : null;
+        this.particles = [];
+        this.ambient = [];
+        this.width = 0;
+        this.height = 0;
+
+        if (this.canvas && this.ctx) {
+          this.resize();
+          window.addEventListener("resize", () => this.resize());
+          this.seedAmbient();
+          this.loop();
+        }
+      }
+
+      resize() {
+        this.width = window.innerWidth;
+        this.height = window.innerHeight;
+        this.canvas.width = this.width;
+        this.canvas.height = this.height;
+      }
+
+      seedAmbient() {
+        this.ambient = [];
+        const count = Math.min(28, Math.floor(this.width / 35));
+        for (let i = 0; i < count; i++) {
+          this.ambient.push({
+            x: Math.random() * this.width,
+            y: Math.random() * this.height,
+            r: 1.5 + Math.random() * 2.5,
+            vy: -0.25 - Math.random() * 0.45,
+            vx: (Math.random() - 0.5) * 0.35,
+            alpha: 0.2 + Math.random() * 0.45,
+            gold: Math.random() > 0.45
+          });
+        }
+      }
+
+      burst(originX, originY, count = 40) {
+        const colors = ["#e8b4b8", "#f4d0d4", "#d4af37", "#ffe49e", "#801836"];
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 2.2 + Math.random() * 6.5;
+          this.particles.push({
+            x: originX,
+            y: originY,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 2.5,
+            size: 4 + Math.random() * 5,
+            color: colors[i % colors.length],
+            alpha: 1,
+            gravity: 0.14,
+            rotation: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 0.18
+          });
+        }
+      }
+
+      loop() {
+        this.ctx.clearRect(0, 0, this.width, this.height);
+
+        for (let i = 0; i < this.ambient.length; i++) {
+          const a = this.ambient[i];
+          a.x += a.vx;
+          a.y += a.vy;
+          if (a.y < -10) {
+            a.y = this.height + 10;
+            a.x = Math.random() * this.width;
+          }
+          if (a.x < -10) a.x = this.width + 10;
+          if (a.x > this.width + 10) a.x = -10;
+
+          this.ctx.save();
+          this.ctx.globalAlpha = a.alpha;
+          this.ctx.fillStyle = a.gold ? "#d4af37" : "#e8b4b8";
+          this.ctx.beginPath();
+          this.ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
+          this.ctx.fill();
+          this.ctx.restore();
+        }
+
+        for (let i = this.particles.length - 1; i >= 0; i--) {
+          const p = this.particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.vx *= 0.985;
+          p.rotation += p.vRot;
+          p.alpha -= 0.014;
+
+          if (p.alpha <= 0) {
+            this.particles.splice(i, 1);
+            continue;
+          }
+
+          this.ctx.save();
+          this.ctx.translate(p.x, p.y);
+          this.ctx.rotate(p.rotation);
+          this.ctx.globalAlpha = Math.max(0, p.alpha);
+          this.ctx.fillStyle = p.color;
+          this.ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+          this.ctx.restore();
+        }
+
+        requestAnimationFrame(() => this.loop());
+      }
+    }
+
+    /* =========================================================================
+       AUDIO SYSTEM + WEB AUDIO API ROMANTIC CELEBRATORY FALLBACK ENGINE
+       ========================================================================= */
+    class BirthdayAudioController {
+      constructor() {
+        this.audioEl = document.getElementById("bgMusic");
+        this.isPlaying = false;
+        this.usingSynth = false;
+        this.audioCtx = null;
+        this.synthInterval = null;
+        this.stepIndex = 0;
+      }
+
+      updateUI() {
+        const icon = document.getElementById("soundIcon");
+        const eq = document.getElementById("eqBars");
+        if (icon) icon.textContent = this.isPlaying ? "🔊" : "🔇";
+        if (eq) {
+          if (this.isPlaying) eq.classList.add("eq-playing");
+          else eq.classList.remove("eq-playing");
+        }
+      }
+
+      async startWithFadeIn() {
+        if (this.isPlaying) return;
+
+        try {
+          this.audioEl.volume = 0.05;
+          await this.audioEl.play();
+          this.isPlaying = true;
+          this.usingSynth = false;
+          this.updateUI();
+
+          let vol = 0.05;
+          const fadeTimer = setInterval(() => {
+            if (!this.isPlaying || vol >= 0.85) {
+              clearInterval(fadeTimer);
+              return;
+            }
+            vol = Math.min(0.85, vol + 0.05);
+            this.audioEl.volume = vol;
+          }, 120);
+        } catch (err) {
+          this.startSynthesizedMusicBox();
+        }
+      }
+
+      startSynthesizedMusicBox() {
+        if (this.isPlaying && this.usingSynth) return;
+
+        try {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) return;
+
+          if (!this.audioCtx) {
+            this.audioCtx = new AudioContextClass();
+          }
+          if (this.audioCtx.state === "suspended") {
+            this.audioCtx.resume();
+          }
+
+          this.isPlaying = true;
+          this.usingSynth = true;
+          this.updateUI();
+
+          // Warm celebratory birthday music-box melody notes (Hz)
+          const melody = [
+            261.63, 261.63, 293.66, 261.63, 349.23, 329.63,
+            261.63, 261.63, 293.66, 261.63, 392.00, 349.23,
+            261.63, 261.63, 523.25, 440.00, 349.23, 329.63, 293.66,
+            466.16, 466.16, 440.00, 349.23, 392.00, 349.23
+          ];
+
+          const playChime = (freq) => {
+            if (!this.audioCtx || !this.isPlaying) return;
+            const now = this.audioCtx.currentTime;
+            const osc = this.audioCtx.createOscillator();
+            const gain = this.audioCtx.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(freq, now);
+
+            gain.gain.setValueAtTime(0.001, now);
+            gain.gain.exponentialRampToValueAtTime(0.09, now + 0.04);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.65);
+
+            osc.connect(gain);
+            gain.connect(this.audioCtx.destination);
+            osc.start(now);
+            osc.stop(now + 0.68);
+          };
+
+          playChime(melody[this.stepIndex % melody.length]);
+          this.stepIndex++;
+
+          clearInterval(this.synthInterval);
+          this.synthInterval = setInterval(() => {
+            if (!this.isPlaying) return;
+            playChime(melody[this.stepIndex % melody.length]);
+            this.stepIndex++;
+          }, 520);
+        } catch (err) {
+          this.isPlaying = false;
+          this.updateUI();
+        }
+      }
+
+      stop() {
+        this.isPlaying = false;
+        if (this.audioEl) {
+          this.audioEl.pause();
+        }
+        clearInterval(this.synthInterval);
+        this.updateUI();
+      }
+
+      toggle() {
+        if (this.isPlaying) {
+          this.stop();
+        } else {
+          this.startWithFadeIn();
+        }
+      }
+
+      loadCustomFile(file) {
+        if (!file) return;
+        this.stop();
+        const url = URL.createObjectURL(file);
+        this.audioEl.src = url;
+        this.audioEl.load();
+        this.startWithFadeIn();
+        showToast("تم تشغيل الأغنية بنجاح 🎵✨");
+      }
+    }
+
+    const audioController = new BirthdayAudioController();
+
+    /* =========================================================================
+       PAGE 1: LIVE 21-YEAR MILESTONE COUNTER, INTERACTIVE HEART & DOOR GATE
+       ========================================================================= */
+    function initLifeMilestoneCounter() {
+      const birthDate = new Date(2005, 11, 18, 0, 0, 0); // Dec 18, 2005
+      const yearsEl = document.getElementById("lifeYears");
+      const daysEl = document.getElementById("lifeDays");
+      const hoursEl = document.getElementById("lifeHours");
+      const minsEl = document.getElementById("lifeMinutes");
+      const secsEl = document.getElementById("lifeSeconds");
+
+      const updateCounter = () => {
+        const now = new Date();
+        let years = now.getFullYear() - birthDate.getFullYear();
+        const lastBirthday = new Date(now.getFullYear(), 11, 18, 0, 0, 0);
+        if (now < lastBirthday) {
+          years--;
+          lastBirthday.setFullYear(now.getFullYear() - 1);
+        }
+
+        const diffMs = Math.max(0, now - lastBirthday);
+        const totalSecs = Math.floor(diffMs / 1000);
+        const days = Math.floor(totalSecs / 86400);
+        const hours = Math.floor((totalSecs % 86400) / 3600);
+        const mins = Math.floor((totalSecs % 3600) / 60);
+        const secs = totalSecs % 60;
+
+        if (yearsEl) yearsEl.textContent = String(Math.max(21, years));
+        if (daysEl) daysEl.textContent = String(days).padStart(2, "0");
+        if (hoursEl) hoursEl.textContent = String(hours).padStart(2, "0");
+        if (minsEl) minsEl.textContent = String(mins).padStart(2, "0");
+        if (secsEl) secsEl.textContent = String(secs).padStart(2, "0");
+      };
+
+      updateCounter();
+      setInterval(updateCounter, 1000);
+    }
+
+    function initPage1SecretDoor() {
+      const heartBtn = document.getElementById("beatingHeartBtn");
+      const heartStage = document.getElementById("heartStage");
+      let sparkIdx = 0;
+
+      if (heartBtn && heartStage) {
+        heartBtn.addEventListener("click", () => {
+          heartBtn.classList.add("fast-beat");
+          setTimeout(() => heartBtn.classList.remove("fast-beat"), 950);
+
+          const spark = document.createElement("span");
+          spark.className = "heart-spark-msg text-xs sm:text-sm font-bold text-blush bg-wine/85 border border-antique/50 px-3 py-1 rounded-full shadow-lg";
+          spark.style.left = "50%";
+          spark.style.top = "0px";
+          spark.textContent = HEART_SPARK_PHRASES[sparkIdx % HEART_SPARK_PHRASES.length];
+          sparkIdx++;
+          heartStage.appendChild(spark);
+          setTimeout(() => spark.remove(), 1650);
+
+          const rect = heartBtn.getBoundingClientRect();
+          if (window.fx) {
+            window.fx.burst(rect.left + rect.width / 2, rect.top + rect.height / 2, 22);
+          }
+        });
+      }
+
+      const hintBtn = document.getElementById("doorHintBtn");
+      const hintMsg = document.getElementById("doorHintMsg");
+      if (hintBtn && hintMsg) {
+        hintBtn.addEventListener("click", () => {
+          hintMsg.classList.toggle("hidden");
+        });
+      }
+
+      const doorForm = document.getElementById("doorForm");
+      const doorInput = document.getElementById("doorPassInput");
+      const doorWrapper = document.getElementById("doorInputWrapper");
+
+      if (doorForm && doorInput) {
+        doorForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const code = (doorInput.value || "").trim().toUpperCase();
+          if (code === "ICAY") {
+            audioController.startWithFadeIn();
+            if (window.fx) {
+              window.fx.burst(window.innerWidth / 2, window.innerHeight / 2, 55);
+            }
+            showToast("الباب اتفتح… أهلاً بيكي يا ندا ✨🤍");
+            setTimeout(() => goToChapter(2), 550);
+          } else {
+            doorWrapper.classList.remove("animate-shake");
+            void doorWrapper.offsetWidth;
+            doorWrapper.classList.add("animate-shake");
+            if (hintMsg) hintMsg.classList.remove("hidden");
+            showToast("الكود مش مظبوط… جربي ICAY 😉");
+          }
+        });
+      }
+    }
+
+    /* =========================================================================
+       PAGE 2: 3D WAX-SEALED ENVELOPE (MANUAL ADVANCE WITH DOWNWARD PROMPT)
+       ========================================================================= */
+    function initPage2Envelope() {
+      const envelope = document.getElementById("envelope3d");
+      const sealBtn = document.getElementById("waxSealBtn");
+      const nextCta = document.getElementById("envelopeNextCta");
+      const proceedBtn = document.getElementById("openEnvelopeBtn");
+
+      if (sealBtn && envelope) {
+        sealBtn.addEventListener("click", () => {
+          if (envelope.classList.contains("is-open")) return;
+          envelope.classList.add("is-open");
+          audioController.startWithFadeIn();
+
+          const rect = sealBtn.getBoundingClientRect();
+          if (window.fx) {
+            window.fx.burst(rect.left + rect.width / 2, rect.top + rect.height / 2, 48);
+          }
+
+          setTimeout(() => {
+            if (nextCta) {
+              nextCta.classList.remove("hidden");
+              nextCta.classList.add("flex");
+            }
+          }, 650);
+        });
+      }
+
+      if (proceedBtn) {
+        proceedBtn.addEventListener("click", () => {
+          goToChapter(3);
+        });
+      }
+    }
+
+    /* =========================================================================
+       PAGE 3: BIRTHDAY CELEBRATION, POLAROIDS, CANDLE & GOLDEN SCRATCH CARD
+       ========================================================================= */
+    let scratchCardInitialized = false;
+
+    function initScratchCardCanvas() {
+      const canvas = document.getElementById("scratchCanvas");
+      if (!canvas) return;
+      const rect = canvas.parentElement.getBoundingClientRect();
+      if (rect.width === 0 || rect.height === 0) return;
+
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      const ctx = canvas.getContext("2d");
+      ctx.scale(dpr, dpr);
+
+      // Rich Metallic Gold & Rose-Gold Foil Gradient
+      const grad = ctx.createLinearGradient(0, 0, rect.width, rect.height);
+      grad.addColorStop(0, "#b8860b");
+      grad.addColorStop(0.28, "#f3d57a");
+      grad.addColorStop(0.55, "#d4af37");
+      grad.addColorStop(0.82, "#e8b4b8");
+      grad.addColorStop(1, "#aa771c");
+
+      ctx.globalCompositeOperation = "source-over";
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, rect.width, rect.height);
+
+      // Subtle Shimmer Diagonal Lines & Prompt Text
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.22)";
+      ctx.lineWidth = 1.5;
+      for (let i = -rect.height; i < rect.width + rect.height; i += 18) {
+        ctx.beginPath();
+        ctx.moveTo(i, 0);
+        ctx.lineTo(i - rect.height, rect.height);
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = "#2b0712";
+      ctx.font = "bold 18px Cairo, sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("✨ اخربشي هنا للكشف عن هديتك ✨", rect.width / 2, rect.height / 2);
+
+      if (scratchCardInitialized) return;
+      scratchCardInitialized = true;
+
+      let isDrawing = false;
+      let revealedCelebrated = false;
+
+      const scratchAt = (clientX, clientY) => {
+        const bounds = canvas.getBoundingClientRect();
+        const x = clientX - bounds.left;
+        const y = clientY - bounds.top;
+
+        ctx.globalCompositeOperation = "destination-out";
+        ctx.beginPath();
+        ctx.arc(x, y, 24, 0, Math.PI * 2);
+        ctx.fill();
+
+        if (!revealedCelebrated) {
+          revealedCelebrated = true;
+          setTimeout(() => {
+            if (window.fx) {
+              window.fx.burst(bounds.left + bounds.width / 2, bounds.top + bounds.height / 2, 32);
+            }
+          }, 900);
+        }
+      };
+
+      canvas.addEventListener("mousedown", (e) => {
+        isDrawing = true;
+        scratchAt(e.clientX, e.clientY);
+      });
+      window.addEventListener("mouseup", () => {
+        isDrawing = false;
+      });
+      canvas.addEventListener("mousemove", (e) => {
+        if (!isDrawing) return;
+        scratchAt(e.clientX, e.clientY);
+      });
+
+      canvas.addEventListener("touchstart", (e) => {
+        isDrawing = true;
+        const touch = e.touches[0];
+        if (touch) scratchAt(touch.clientX, touch.clientY);
+      }, { passive: true });
+      canvas.addEventListener("touchend", () => {
+        isDrawing = false;
+      });
+      canvas.addEventListener("touchmove", (e) => {
+        if (!isDrawing) return;
+        const touch = e.touches[0];
+        if (touch) scratchAt(touch.clientX, touch.clientY);
+      }, { passive: true });
+    }
+
+    function initPage3Celebration() {
+      // 1. Render 10 Personal Birthday Messages
+      const messagesGrid = document.getElementById("tenMessagesGrid");
+      if (messagesGrid) {
+        messagesGrid.innerHTML = TEN_BIRTHDAY_MESSAGES.map((item) => `
+          <article class="romance-glass rounded-2xl p-5 border border-rosegold/30 hover:border-antique/60 transition-all flex items-start gap-3.5">
+            <span dir="ltr" class="shrink-0 w-9 h-9 rounded-full bg-wine/75 border border-antique/50 flex items-center justify-center font-serif text-xs font-bold text-antique">
+              ${item.num}
+            </span>
+            <p class="text-sm sm:text-base text-ivory/95 leading-relaxed">
+              ${item.text}
+            </p>
+          </article>
+        `).join("");
+      }
+
+      // 2. Render 4 Pre-Wired Polaroid Frames with Live Preview File Picker
+      const polaroidGrid = document.getElementById("polaroidGrid");
+      if (polaroidGrid) {
+        polaroidGrid.innerHTML = MAIN_POLAROID_PHOTOS.map((photo, idx) => `
+          <div class="polaroid-card flex flex-col justify-between cursor-pointer" style="transform: rotate(${photo.tilt});" data-polaroid-idx="${idx}">
+            <div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-burgundy/20 border border-wine/20">
+              <img
+                src="${photo.src}"
+                alt="${photo.caption}"
+                class="w-full h-full object-cover"
+                onerror="this.onerror=null; this.src='https://placehold.co/400x500/3b0918/f4d0d4?text=Nada+18+%C2%B7+12';"
+              />
+              <span class="absolute bottom-2 right-2 bg-velvet/75 text-blush text-[10px] px-2 py-0.5 rounded-full backdrop-blur-sm">
+                📷 تغيير
+              </span>
+            </div>
+            <p class="font-amiri text-lg font-bold text-burgundy text-center mt-3 mb-0.5">
+              ${photo.caption}
+            </p>
+            <input type="file" accept="image/*" class="hidden polaroid-file-input" />
+          </div>
+        `).join("");
+
+        polaroidGrid.querySelectorAll(".polaroid-card").forEach((card) => {
+          const fileInput = card.querySelector(".polaroid-file-input");
+          const imgEl = card.querySelector("img");
+          card.addEventListener("click", () => fileInput.click());
+          fileInput.addEventListener("change", (e) => {
+            const file = e.target.files && e.target.files[0];
+            if (file) {
+              imgEl.src = URL.createObjectURL(file);
+              showToast("تم تحديث الصورة في المعاينة ✨");
+            }
+          });
+        });
+      }
+
+      // 3. Cow Joke Card Easter Egg Burst
+      const cowCard = document.getElementById("cowJokeCard");
+      if (cowCard) {
+        cowCard.addEventListener("click", () => {
+          const rect = cowCard.getBoundingClientRect();
+          if (window.fx) window.fx.burst(rect.left + rect.width / 2, rect.top + rect.height / 2, 30);
+          showToast("أحلى عجل في المجرة يا ندا 😂👑");
+        });
+      }
+
+      // 4. Interactive Birthday Wish Candle
+      const candleBtn = document.getElementById("wishCandleBtn");
+      const flameEl = document.getElementById("candleFlame");
+      const smokeBox = document.getElementById("candleSmokeContainer");
+      const blessingBox = document.getElementById("wishBlessingBox");
+      const candleTitle = document.getElementById("candleTitle");
+      let candleBlown = false;
+
+      if (candleBtn && flameEl) {
+        const blowCandle = () => {
+          if (candleBlown) return;
+          candleBlown = true;
+          flameEl.style.display = "none";
+
+          // Spawn rising smoke puffs
+          for (let i = 0; i < 3; i++) {
+            setTimeout(() => {
+              const puff = document.createElement("span");
+              puff.className = "candle-smoke";
+              smokeBox.appendChild(puff);
+              setTimeout(() => puff.remove(), 1700);
+            }, i * 180);
+          }
+
+          if (candleTitle) candleTitle.textContent = "أمنيتك وصلت السما يا ندا ✨🤍";
+          if (blessingBox) blessingBox.classList.remove("hidden");
+
+          const rect = candleBtn.getBoundingClientRect();
+          if (window.fx) {
+            window.fx.burst(rect.left + rect.width / 2, rect.top, 65);
+          }
+          showToast("كل سنة وإنتِ محققة كل أحلامك يا ندا 🕯️✨");
+        };
+
+        candleBtn.addEventListener("click", blowCandle);
+        candleBtn.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            blowCandle();
+          }
+        });
+      }
+
+      // 5. Teaser Arrow CTA to Page 4 (Secret VIP Vault)
+      const teaserBtn = document.getElementById("goToVaultTeaserBtn");
+      if (teaserBtn) {
+        teaserBtn.addEventListener("click", () => goToChapter(4));
+      }
+    }
+
+    /* =========================================================================
+       PAGE 4: SECRET VIP VAULT ("عجلي المفضل"), REVEAL CARDS & MOOD CHECK
+       ========================================================================= */
+    function normalizeArabicPasscode(str) {
+      return (str || "")
+        .trim()
+        .replace(/\s+/g, " ")
+        .replace(/[ى]/g, "ي")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/[ة]/g, "ه");
+    }
+
+    function initPage4SecretVault() {
+      const vaultForm = document.getElementById("vaultUnlockForm");
+      const vaultInput = document.getElementById("vaultPassInput");
+      const vaultWrapper = document.getElementById("vaultInputWrapper");
+      const lockScreen = document.getElementById("vaultLockScreen");
+      const unlockedContent = document.getElementById("vaultUnlockedContent");
+
+      // Hint toggle
+      const vaultHintBtn = document.getElementById("vaultHintBtn");
+      if (vaultHintBtn) {
+        vaultHintBtn.addEventListener("click", () => {
+          document.getElementById("vaultHintMsg").classList.toggle("hidden");
+        });
+      }
+
+      // Passcode Gate ("عجلي المفضل")
+      if (vaultForm) {
+        vaultForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const entered = normalizeArabicPasscode(vaultInput.value);
+          const expected = normalizeArabicPasscode("عجلي المفضل");
+
+          if (entered === expected) {
+            lockScreen.classList.add("hidden");
+            unlockedContent.classList.remove("hidden");
+            if (window.fx) {
+              window.fx.burst(window.innerWidth / 2, window.innerHeight / 3, 75);
+            }
+            showToast("الخزنة اتفتحت! أهلاً بيكي يا عجلي المفضل 🤍🔐");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          } else {
+            vaultWrapper.classList.remove("animate-shake");
+            void vaultWrapper.offsetWidth;
+            vaultWrapper.classList.add("animate-shake");
+            document.getElementById("vaultHintMsg").classList.remove("hidden");
+            showToast("الكلمة مش صح… جربي تاني أو دوسي على التلميح 😉");
+          }
+        });
+      }
+
+      // Highlight Video Player Fallback & Live Preview Uploader
+      const videoPlayer = document.getElementById("vaultVideoPlayer");
+      const videoOverlay = document.getElementById("videoFallbackOverlay");
+      const videoUpload = document.getElementById("vaultVideoUpload");
+
+      if (videoPlayer && videoOverlay) {
+        videoPlayer.addEventListener("error", () => {
+          videoOverlay.classList.remove("hidden");
+        });
+      }
+
+      if (videoUpload && videoPlayer) {
+        videoUpload.addEventListener("change", (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (file) {
+            videoPlayer.src = URL.createObjectURL(file);
+            if (videoOverlay) videoOverlay.classList.add("hidden");
+            videoPlayer.play().catch(() => {});
+            showToast("تم تحميل الفيديو في الخزنة للمعاينة 🎬");
+          }
+        });
+      }
+
+      // Render Two Interactive Slide-Up Reveal Cards
+      const revealGrid = document.getElementById("vaultRevealCardsGrid");
+      if (revealGrid) {
+        revealGrid.innerHTML = VAULT_REVEAL_CARDS.map((card) => `
+          <div class="reveal-vault-card romance-glass rounded-3xl p-6 sm:p-8 border border-rosegold/40 flex items-center justify-center text-center">
+            <!-- Slide-Up Locked Cover -->
+            <div class="reveal-card-cover">
+              <span dir="ltr" class="text-[11px] font-serif uppercase tracking-[0.25em] text-antique mb-2">
+                ${card.tag}
+              </span>
+              <h4 class="text-lg sm:text-xl font-extrabold text-blush mb-1">
+                ${card.coverTitle}
+              </h4>
+              <p class="text-xs text-dusty/80">
+                ${card.coverHint} 👆
+              </p>
+            </div>
+
+            <!-- Revealed Inner Heartfelt Message -->
+            <div class="reveal-card-inner">
+              <span dir="ltr" class="block text-[11px] font-serif uppercase tracking-[0.25em] text-antique mb-2">
+                ${card.tag}
+              </span>
+              <p class="font-amiri text-xl sm:text-2xl font-bold text-ivory leading-relaxed">
+                "${card.body}"
+              </p>
+            </div>
+          </div>
+        `).join("");
+
+        revealGrid.querySelectorAll(".reveal-vault-card").forEach((cardEl) => {
+          cardEl.addEventListener("click", () => {
+            if (cardEl.classList.contains("is-revealed")) return;
+            cardEl.classList.add("is-revealed");
+            const rect = cardEl.getBoundingClientRect();
+            if (window.fx) {
+              window.fx.burst(rect.left + rect.width / 2, rect.top + rect.height / 2, 36);
+            }
+          });
+        });
+      }
+
+      // Final 3-Choice Mood Check + Evasive "عادي" Button + Safe Clipboard / WhatsApp Reply
+      const resultPanel = document.getElementById("moodResultPanel");
+      const resultMsg = document.getElementById("moodResultMessage");
+      const waBtn = document.getElementById("whatsappReplyBtn");
+      const clipboardNote = document.getElementById("clipboardConfirmNote");
+      const dodgingBtn = document.getElementById("dodgingNormalBtn");
+      let selectedMoodAnswer = "";
+
+      document.querySelectorAll(".mood-choice-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const mood = btn.dataset.mood || "";
+          selectedMoodAnswer = mood;
+          const replyText = mood.includes("جدا")
+            ? "وده بالظبط اللي يهمني في الدنيا كلها يا ندا… كل سنة وإنتِ دايمًا مبسوطة ومنورة حياتي 🤍✨"
+            : "يارب دايمًا مبسوطة ومرتاحة البال يا ندا… ولسه الجاي أحلى بإذن الله 🌹✨";
+
+          resultMsg.textContent = replyText;
+          resultPanel.classList.remove("hidden");
+          if (clipboardNote) clipboardNote.classList.add("hidden");
+
+          if (window.fx) {
+            window.fx.burst(window.innerWidth / 2, window.innerHeight / 2, 65);
+          }
+          resultPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+      });
+
+      if (waBtn) {
+        waBtn.addEventListener("click", () => {
+          const rawText = `فتحت مفاجأة عيد ميلادي (18 · 12) ودخلت الخزنة السرية 🤍\nوإجابتي على سؤالك: ${selectedMoodAnswer}`;
+          const copied = copyTextToClipboard(rawText);
+
+          if (clipboardNote) {
+            clipboardNote.textContent = copied
+              ? "تم نسخ رسالتك بنجاح! ابعتيها دلوقتي على واتساب 💌✨"
+              : "جاهزة للإرسال على واتساب 💌✨";
+            clipboardNote.classList.remove("hidden");
+          }
+
+          showToast("تم نسخ إجابتك! افتحي واتساب وابعتيها 💌✨");
+
+          // Only attempt external navigation when hosted on a real HTTP/HTTPS origin (not sandboxed blob/about preview)
+          const protocol = window.location.protocol;
+          if (protocol === "http:" || protocol === "https:") {
+            const waMessage = encodeURIComponent(rawText);
+            const cleanPhone = (WHATSAPP_NUMBER || "").replace(/[^\d]/g, "");
+            const targetUrl = cleanPhone
+              ? `https://wa.me/${cleanPhone}?text=${waMessage}`
+              : `https://wa.me/?text=${waMessage}`;
+            window.open(targetUrl, "_blank", "noopener,noreferrer");
+          }
+        });
+      }
+
+      // Playful evasive behavior on "عادي 😒"
+      if (dodgingBtn) {
+        let dodgeCount = 0;
+        const dodgeAction = (e) => {
+          dodgeCount++;
+          const offsetX = (Math.random() > 0.5 ? 1 : -1) * (55 + Math.random() * 55);
+          const offsetY = (Math.random() > 0.5 ? 1 : -1) * (24 + Math.random() * 28);
+          dodgingBtn.style.transform = `translate(${offsetX}px, ${offsetY}px)`;
+          if (dodgeCount >= 2) {
+            showToast("الاختيار ده عطلان النهارده بمناسبة عيد ميلادك يا ندا… اختاري مبسوطة 😂❤️");
+          }
+          if (e) e.preventDefault();
+        };
+
+        dodgingBtn.addEventListener("mouseenter", dodgeAction);
+        dodgingBtn.addEventListener("click", dodgeAction);
+      }
+
+      // Back to Page 3 button
+      const backBtn = document.getElementById("backToPage3Btn");
+      if (backBtn) {
+        backBtn.addEventListener("click", () => goToChapter(3));
+      }
+    }
+
+    /* =========================================================================
+       WINDOW ONLOAD INITIALIZATION
+       ========================================================================= */
+    window.onload = function () {
+      window.fx = new ParticleFX(document.getElementById("fxCanvas"));
+
+      initLifeMilestoneCounter();
+      initPage1SecretDoor();
+      initPage2Envelope();
+      initPage3Celebration();
+      initPage4SecretVault();
+
+      // Top-right toolbar controls
+      document.getElementById("soundToggleBtn").addEventListener("click", () => {
+        audioController.toggle();
+      });
+
+      const liveAudioInput = document.getElementById("liveAudioInput");
+      document.getElementById("pickAudioBtn").addEventListener("click", () => {
+        liveAudioInput.click();
+      });
+      liveAudioInput.addEventListener("change", (e) => {
+        const file = e.target.files && e.target.files[0];
+        audioController.loadCustomFile(file);
+      });
+
+      // Quick chapter dots (1-4)
+      document.querySelectorAll(".nav-dot").forEach((dot) => {
+        dot.addEventListener("click", () => {
+          const targetPage = Number(dot.dataset.navPage);
+          goToChapter(targetPage);
+        });
+      });
+    };
+  </script>
+</body>
+</html>
